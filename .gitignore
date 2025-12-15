@@ -1,0 +1,6 @@
+.env
+__pycache__/
+venv/
+uploaded_ontology.xlsx
+uploaded_files/
+chunks.index
